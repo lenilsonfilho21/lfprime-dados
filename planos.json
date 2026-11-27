@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-27T16:30:10-03:00",
+ "atualizado": "2026-11-27T16:34:45-03:00",
  "planos": [
   {
    "id": "essencial",
@@ -32,6 +32,17 @@
    "unico": null,
    "consulta": true,
    "pers": true,
+   "dominio": "nao"
+  },
+  {
+   "id": "p5c52d535",
+   "nome": "Edição de Videos",
+   "desc": "",
+   "anual": null,
+   "mensal": null,
+   "unico": 49.9,
+   "consulta": false,
+   "pers": false,
    "dominio": "nao"
   }
  ]
