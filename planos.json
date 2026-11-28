@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T09:26:32-03:00",
+ "atualizado": "2026-11-28T09:27:52-03:00",
  "planos": [
   {
    "id": "essencial",
@@ -43,7 +43,7 @@
    "tipo": "site",
    "desc": "Sistema completo de gestão comercial personalizado com a identidade visual da empresa; controle de vendas, estoque e inventário; gestão de compras e fornecedores; cadastro e relacionamento com clientes (CRM); controle de fiado, cobranças e pagamentos integrados à InfinitePay; programa de fidelidade; acompanhamento de faturamento, lucros, margens e relatórios financeiros; alertas de estoque baixo e produtos esgotados; catálogo digital integrado ao estoque, com fotos, preços, disponibilidade dos produtos e contato pelo WhatsApp. Tudo em uma única plataforma.",
    "anual": null,
-   "mensal": 49.9,
+   "mensal": 59.9,
    "unico": 1199.0,
    "consulta": false,
    "pers": false,
