@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T09:22:06-03:00",
+ "atualizado": "2026-11-28T09:23:51-03:00",
  "planos": [
   {
    "id": "essencial",
@@ -36,6 +36,18 @@
    "consulta": false,
    "pers": false,
    "dominio": "nao"
+  },
+  {
+   "id": "pfc2945de",
+   "nome": "Premium Commerce",
+   "tipo": "site",
+   "desc": "",
+   "anual": null,
+   "mensal": 49.9,
+   "unico": 1199.0,
+   "consulta": false,
+   "pers": false,
+   "dominio": "sim"
   }
  ]
 }
