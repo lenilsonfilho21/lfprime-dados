@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T08:51:38-03:00",
+ "atualizado": "2026-11-28T09:22:06-03:00",
  "planos": [
   {
    "id": "essencial",
@@ -15,7 +15,7 @@
   },
   {
    "id": "premium",
-   "nome": "Premium",
+   "nome": "Premium Service",
    "tipo": "site",
    "desc": "site + sistema: tudo do Essencial, mais agendamento online 24 horas, painel administrativo, cadastro e gestão de clientes, lembretes e notificações, relatórios e recursos conforme o segmento.",
    "anual": 99.9,
