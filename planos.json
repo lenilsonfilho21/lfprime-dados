@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T09:24:44-03:00",
+ "atualizado": "2026-11-28T09:26:32-03:00",
  "planos": [
   {
    "id": "essencial",
@@ -28,8 +28,8 @@
   {
    "id": "p5c52d535",
    "nome": "Edição de Videos",
-   "tipo": "site",
-   "desc": "",
+   "tipo": "video",
+   "desc": "Edição profissional de vídeos para redes sociais, anúncios, divulgação de produtos e serviços e conteúdos institucionais. Inclui cortes dinâmicos, transições, legendas, efeitos visuais, tratamento de áudio, correção de cores, trilhas sonoras e aplicação da identidade visual da empresa. Conteúdo personalizado e otimizado para Instagram, TikTok, YouTube e campanhas publicitárias, com foco em qualidade, engajamento e valorização da sua marca.",
    "anual": null,
    "mensal": null,
    "unico": 49.9,
