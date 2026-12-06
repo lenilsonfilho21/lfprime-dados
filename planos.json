@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T11:06:02-03:00",
+ "atualizado": "2026-12-06T11:06:59-03:00",
  "planos": [
   {
    "id": "essencial",
@@ -41,11 +41,24 @@
    "dominio": "sim"
   },
   {
+   "id": "pfc2945de",
+   "nome": "Premium Commerce",
+   "tipo": "site",
+   "mensalidade": "sim",
+   "desc": "Sistema completo de gestão comercial personalizado com a identidade visual da empresa; controle de vendas, estoque e inventário; gestão de compras e fornecedores; cadastro e relacionamento com clientes (CRM); controle de fiado, cobranças e pagamentos integrados à InfinitePay; programa de fidelidade; acompanhamento de faturamento, lucros, margens e relatórios financeiros; alertas de estoque baixo e produtos esgotados; catálogo digital integrado ao estoque, com fotos, preços, disponibilidade dos produtos e contato pelo WhatsApp. Tudo em uma única plataforma.",
+   "anual": null,
+   "mensal": 49.9,
+   "unico": 697.0,
+   "consulta": false,
+   "pers": false,
+   "dominio": "sim"
+  },
+  {
    "id": "outro",
    "nome": "Sob Medida",
    "tipo": "site",
    "mensalidade": "sim",
-   "desc": "conforme o escopo descrito em anexo, que faz parte deste contrato.",
+   "desc": "Projetos fora do padrão: sites e sistemas com funções específicas para o seu negócio. Valor combinado conforme o projeto.",
    "anual": null,
    "mensal": null,
    "unico": null,
@@ -65,19 +78,6 @@
    "consulta": false,
    "pers": false,
    "dominio": "nao"
-  },
-  {
-   "id": "pfc2945de",
-   "nome": "Premium Commerce",
-   "tipo": "site",
-   "mensalidade": "sim",
-   "desc": "Sistema completo de gestão comercial personalizado com a identidade visual da empresa; controle de vendas, estoque e inventário; gestão de compras e fornecedores; cadastro e relacionamento com clientes (CRM); controle de fiado, cobranças e pagamentos integrados à InfinitePay; programa de fidelidade; acompanhamento de faturamento, lucros, margens e relatórios financeiros; alertas de estoque baixo e produtos esgotados; catálogo digital integrado ao estoque, com fotos, preços, disponibilidade dos produtos e contato pelo WhatsApp. Tudo em uma única plataforma.",
-   "anual": null,
-   "mensal": 49.9,
-   "unico": 697.0,
-   "consulta": false,
-   "pers": false,
-   "dominio": "sim"
   },
   {
    "id": "pacote4videos",
