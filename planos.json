@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T10:21:55-03:00",
+ "atualizado": "2026-12-06T11:06:02-03:00",
  "planos": [
   {
    "id": "essencial",
@@ -7,9 +7,22 @@
    "tipo": "site",
    "mensalidade": "sim",
    "desc": "site de apresentação: página com nome, marca, fotos e descrição da empresa; serviços ou produtos; endereço, localização, horários e contato; botão de WhatsApp; link para a bio do Instagram e para o perfil no Google Maps; adaptado para celular, tablet e computador. Não inclui agenda online nem painel de gestão.",
-   "anual": 59.9,
-   "mensal": 79.9,
-   "unico": null,
+   "anual": null,
+   "mensal": 29.9,
+   "unico": 297.0,
+   "consulta": false,
+   "pers": false,
+   "dominio": "sim"
+  },
+  {
+   "id": "caprichado",
+   "nome": "Site Caprichado",
+   "tipo": "site",
+   "mensalidade": "sim",
+   "desc": "Site com design exclusivo, animações e mais seções, feito sob medida para a sua marca. Hospedagem, domínio, backup e suporte inclusos.",
+   "anual": null,
+   "mensal": 39.9,
+   "unico": 497.0,
    "consulta": false,
    "pers": false,
    "dominio": "sim"
@@ -20,18 +33,31 @@
    "tipo": "site",
    "mensalidade": "sim",
    "desc": "site + sistema: tudo do Essencial, mais agendamento online 24 horas, painel administrativo, cadastro e gestão de clientes, lembretes e notificações, relatórios e recursos conforme o segmento.",
-   "anual": 99.9,
-   "mensal": 119.9,
-   "unico": null,
+   "anual": null,
+   "mensal": 49.9,
+   "unico": 597.0,
    "consulta": false,
    "pers": false,
    "dominio": "sim"
   },
   {
+   "id": "outro",
+   "nome": "Sob Medida",
+   "tipo": "site",
+   "mensalidade": "sim",
+   "desc": "conforme o escopo descrito em anexo, que faz parte deste contrato.",
+   "anual": null,
+   "mensal": null,
+   "unico": null,
+   "consulta": true,
+   "pers": true,
+   "dominio": "nao"
+  },
+  {
    "id": "p5c52d535",
    "nome": "Edição de Videos",
    "tipo": "video",
-   "mensalidade": "sim",
+   "mensalidade": "nao",
    "desc": "Edição profissional de vídeos para redes sociais, anúncios, divulgação de produtos e serviços e conteúdos institucionais. Inclui cortes dinâmicos, transições, legendas, efeitos visuais, tratamento de áudio, correção de cores, trilhas sonoras e aplicação da identidade visual da empresa. Conteúdo personalizado e otimizado para Instagram, TikTok, YouTube e campanhas publicitárias, com foco em qualidade, engajamento e valorização da sua marca.",
    "anual": null,
    "mensal": null,
@@ -47,11 +73,24 @@
    "mensalidade": "sim",
    "desc": "Sistema completo de gestão comercial personalizado com a identidade visual da empresa; controle de vendas, estoque e inventário; gestão de compras e fornecedores; cadastro e relacionamento com clientes (CRM); controle de fiado, cobranças e pagamentos integrados à InfinitePay; programa de fidelidade; acompanhamento de faturamento, lucros, margens e relatórios financeiros; alertas de estoque baixo e produtos esgotados; catálogo digital integrado ao estoque, com fotos, preços, disponibilidade dos produtos e contato pelo WhatsApp. Tudo em uma única plataforma.",
    "anual": null,
-   "mensal": 59.9,
-   "unico": 1199.0,
+   "mensal": 49.9,
+   "unico": 697.0,
    "consulta": false,
    "pers": false,
    "dominio": "sim"
+  },
+  {
+   "id": "pacote4videos",
+   "nome": "Pacote 4 Vídeos",
+   "tipo": "video",
+   "mensalidade": "nao",
+   "desc": "4 vídeos editados para redes sociais, ideal para postar 1 por semana.",
+   "anual": null,
+   "mensal": null,
+   "unico": 169.9,
+   "consulta": false,
+   "pers": false,
+   "dominio": "nao"
   }
  ]
 }
