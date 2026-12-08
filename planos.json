@@ -1,9 +1,9 @@
 {
- "atualizado": "2026-12-08T15:45:58-03:00",
+ "atualizado": "2026-12-08T15:53:57-03:00",
  "planos": [
   {
    "id": "essencial",
-   "nome": "Essencial",
+   "nome": "Site Essencial",
    "tipo": "site",
    "mensalidade": "sim",
    "desc": "Site de apresentação: página com nome, marca, fotos e descrição da empresa; serviços ou produtos; endereço, localização, horários e contato; botão de WhatsApp; link para a bio do Instagram e para o perfil no Google Maps; adaptado para celular, tablet e computador; não inclui agenda online nem painel de gestão",
@@ -19,7 +19,7 @@
    "nome": "Site Exclusivo",
    "tipo": "site",
    "mensalidade": "sim",
-   "desc": "Tudo do Essencial; design exclusivo feito para a sua marca; animações e efeitos modernos; mais seções, como galeria, depoimentos e perguntas frequentes; ajustes até ficar do seu jeito; hospedagem, domínio, backup e suporte inclusos",
+   "desc": "Tudo do Site Essencial; design exclusivo feito para a sua marca; animações e efeitos modernos; mais seções, como galeria, depoimentos e perguntas frequentes; ajustes até ficar do seu jeito; hospedagem, domínio, backup e suporte inclusos",
    "anual": null,
    "mensal": 49.9,
    "unico": 497.0,
@@ -29,7 +29,7 @@
   },
   {
    "id": "premium",
-   "nome": "Premium Service",
+   "nome": "Sistema de Agendamento",
    "tipo": "site",
    "mensalidade": "sim",
    "desc": "Sistema privado do seu negócio, com login; agendamento online 24 horas; painel administrativo; cadastro e gestão de clientes; lembretes e notificações; relatórios e recursos conforme o segmento",
@@ -42,16 +42,16 @@
   },
   {
    "id": "pfc2945de",
-   "nome": "Premium Commerce",
+   "nome": "Sistema de Vendas e Estoque",
    "tipo": "site",
    "mensalidade": "sim",
-   "desc": "Sistema completo de gestão comercial personalizado com a identidade visual da empresa; controle de vendas, estoque e inventário; gestão de compras e fornecedores; cadastro e relacionamento com clientes (CRM); controle de fiado, cobranças e pagamentos integrados à InfinitePay; programa de fidelidade; acompanhamento de faturamento, lucros, margens e relatórios financeiros; alertas de estoque baixo e produtos esgotados; catálogo digital integrado ao estoque, com fotos, preços, disponibilidade dos produtos e contato pelo WhatsApp. Tudo em uma única plataforma.",
+   "desc": "Sistema privado da sua loja, com login; vendas, estoque e inventário; fiado com cobrança e lembretes; compras e custo real de cada produto; cadastro de clientes e programa de fidelidade; faturamento, lucro e relatórios; catálogo online com preços e botão do WhatsApp; cobrança por link de Pix e cartão",
    "anual": null,
    "mensal": 59.9,
    "unico": 697.0,
    "consulta": false,
    "pers": false,
-   "dominio": "sim"
+   "dominio": "nao"
   },
   {
    "id": "outro",
