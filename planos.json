@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T15:53:57-03:00",
+ "atualizado": "2026-12-12T08:47:06-03:00",
  "planos": [
   {
    "id": "essencial",
@@ -47,11 +47,11 @@
    "mensalidade": "sim",
    "desc": "Sistema privado da sua loja, com login; vendas, estoque e inventário; fiado com cobrança e lembretes; compras e custo real de cada produto; cadastro de clientes e programa de fidelidade; faturamento, lucro e relatórios; catálogo online com preços e botão do WhatsApp; cobrança por link de Pix e cartão",
    "anual": null,
-   "mensal": 59.9,
-   "unico": 697.0,
+   "mensal": 69.9,
+   "unico": 797.0,
    "consulta": false,
    "pers": false,
-   "dominio": "nao"
+   "dominio": "sim"
   },
   {
    "id": "outro",
